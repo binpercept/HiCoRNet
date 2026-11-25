@@ -1,0 +1,36 @@
+# Operating system and editors
+.DS_Store
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Local datasets and generated artifacts
+datasets/*
+!datasets/README.md
+checkpoints/
+weights/
+outputs/
+results/
+logs/
+runs/
+wandb/
+
+# Model and deployment artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
