@@ -7,14 +7,12 @@ Repository for **HiCoRNet: High-Resolution Cross-Scale Refinement for RGB-Therma
 ## Repository structure
 
 ```text
-code/       Model, data-loading, training, evaluation, and utility code
-configs/    Dataset and experiment configurations
-datasets/   Dataset preparation instructions and expected directory layouts
-scripts/    Reproducible train, evaluate, infer, and export entry points
-weights/    Checkpoint download instructions and integrity information
-results/    Metrics, logs, and links to reproducibility artifacts
-docs/       Installation, reproduction, and implementation documentation
-assets/     Architecture figures and qualitative examples
+src/        Reusable model, data, optimization, and solver code
+configs/    Dataset, model, experiment, and runtime configurations
+tools/      Dataset preparation, inference, visualization, benchmarking, and deployment
+datasets/   Local dataset layout and preparation instructions; data files are ignored
+assets/     Lightweight figures and qualitative examples for documentation
+reference/  Upstream project links, pinned revisions, patches, and license notes
 ```
 
 ## Data policy
