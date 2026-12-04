@@ -34,3 +34,18 @@ wandb/
 *.ckpt
 *.onnx
 *.engine
+
+# Reproducibility metadata: keep only these split files
+!datasets/M3FD/
+datasets/M3FD/*
+!datasets/M3FD/train.txt
+!datasets/M3FD/val.txt
+!datasets/R-LiViT_COCO/
+datasets/R-LiViT_COCO/*
+!datasets/R-LiViT_COCO/train.txt
+!datasets/R-LiViT_COCO/test.txt
+!datasets/R-LiViT_COCO/test_day.txt
+!datasets/R-LiViT_COCO/test_night.txt
+!datasets/R-LiViT_COCO/train_sequences.txt
+!datasets/R-LiViT_COCO/test_sequences.txt
+!datasets/R-LiViT_COCO/split_manifest.json
